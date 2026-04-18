@@ -1,0 +1,6 @@
+{
+  "name": "WeChatBi App (Offline Mesh)",
+  "description": "An offline communication system for Android using Bluetooth, Wi-Fi Direct, and BLE Mesh routing for extended range.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
